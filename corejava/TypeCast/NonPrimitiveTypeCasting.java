@@ -2,8 +2,12 @@
 
 ---   IMPORTANT NOTE   ---
 
- * i) A reference variable can only access variables or methods of THE TYPE MENTIONED ONLY (left side).
-
+ * i) A reference variable can only access variables or methods of THE TYPE MENTIONED ONLY (left side). 
+ * eg: When obj of type MobilePhone has Motorola object, it can access no1 which is present in MobilePhone but not no2.
+ *
+ * ii) When you upcast an object and try to access the method which is present in both super class and sub class,
+ * the overridden method (.display()) is called i.e method in Motorola's display() method. (dont get confused)
+ *
  */
 package TypeCast;
 
